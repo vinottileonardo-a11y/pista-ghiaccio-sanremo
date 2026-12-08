@@ -2938,6 +2938,12 @@
   "testo": "Gli orari di Wonderland on Ice: dal lunedì al venerdì dalle quindici alle ventidue; il sabato, la domenica e i festivi dalle dieci fino a mezzanotte. Vi aspettiamo!"
  },
  {
+  "id": "zucchero_filato",
+  "file": "zucchero_filato.mp3",
+  "categoria": "servizi",
+  "testo": "Che profumino dolce nell'aria! A Wonderland on Ice c'è lo zucchero filato: soffice come una nuvola e fatto al momento! Grandi e piccini, venite a prenderne uno: è una vera bontà!"
+ },
+ {
   "id": "jingle_richiamo",
   "file": "jingle_richiamo.mp3",
   "categoria": "jingle",
